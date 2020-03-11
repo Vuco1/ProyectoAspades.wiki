@@ -22,5 +22,5 @@ CIFP Virgen de Gracia
 * Los administradores tienen secciones a parte. Estas deben contar con textos explicativos que aclaren el significado de los iconos usados.
 
 2.Diagrama de Casos de Uso.
-![](https://i.imgur.com/TSZTXFO.png)
+![](https://i.imgur.com/wxsjH6D.png)
 
