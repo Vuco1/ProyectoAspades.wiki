@@ -24,3 +24,4 @@ CIFP Virgen de Gracia
 2.Diagrama de Casos de Uso.
 ![](https://i.imgur.com/wxsjH6D.png)
 
+3.Diagrama de Clase
